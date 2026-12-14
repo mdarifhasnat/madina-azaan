@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0d3027"/><path d="M256 80c-66 0-120 54-120 120v90h240v-90c0-66-54-120-120-120zm-160 240h320v38H96zm35 65h250v36H131z" fill="#e5c27b"/><path d="M236 80h40V45h-40z" fill="#e5c27b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#155b43"/><stop offset="1" stop-color="#062c20"/></linearGradient>
+ <linearGradient id="marble" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffef2"/><stop offset="1" stop-color="#d9d5bd"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe8a0"/><stop offset="1" stop-color="#c99b3b"/></linearGradient>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#bg)"/>
+<!-- crescent -->
+<path d="M257 46a35 35 0 1 0 35 48 39 39 0 1 1-35-48Z" fill="url(#gold)"/>
+<!-- outer minarets -->
+<g fill="url(#marble)" stroke="#c7b98e" stroke-width="2">
+ <path d="M77 357V184h22v173zm-7-173h36l-18-27zM73 221h30v10H73zm-4 132h38v13H69z"/>
+ <path d="M413 357V184h22v173zm-7-173h36l-18-27zm-4 37h30v10h-30zm-4 132h38v13h-38z"/>
+ <path d="M132 357V245h17v112zm-5-112h27l-13.5-16zm-2 28h31v8h-31zm-3 78h37v10h-37z"/>
+ <path d="M363 357V245h17v112zm-5-112h27l-13.5-16zm-2 28h31v8h-31zm-3 78h37v10h-37z"/>
+</g>
+<g fill="url(#gold)">
+ <path d="M86 147h4v13h-4zM82 143a6 6 0 1 1 12 0l-6 10z"/>
+ <path d="M422 147h4v13h-4zM418 143a6 6 0 1 1 12 0l-6 10z"/>
+ <path d="M138 222h4v10h-4zM135 218a5 5 0 1 1 10 0l-5 8z"/>
+ <path d="M370 222h4v10h-4zM367 218a5 5 0 1 1 10 0l-5 8z"/>
+</g>
+<!-- mosque body -->
+<path d="M104 358v-57h304v57z" fill="url(#marble)" stroke="#c7b98e" stroke-width="2"/>
+<path d="M117 301q0-34 34-34t34 34v57h-68zm176 0q0-34 34-34t34 34v57h-68z" fill="url(#marble)" stroke="#c7b98e" stroke-width="2"/>
+<!-- side domes -->
+<path d="M139 268a34 34 0 0 1 68 0zM305 268a34 34 0 0 1 68 0z" fill="url(#marble)" stroke="#c7b98e" stroke-width="2"/>
+<path d="M172 230h3v13h-3zm-4-4a5 5 0 1 1 10 0l-5 8zM338 230h3v13h-3zm-4-4a5 5 0 1 1 10 0l-5 8z" fill="url(#gold)"/>
+<!-- central drum and dome -->
+<path d="M190 252h132v106H190z" fill="url(#marble)" stroke="#c7b98e" stroke-width="2"/>
+<path d="M196 252a60 60 0 0 1 120 0z" fill="url(#marble)" stroke="#c7b98e" stroke-width="2"/>
+<path d="M254 178h4v17h-4zM248 176a8 8 0 1 1 16 0l-8 12z" fill="url(#gold)"/>
+<!-- arches -->
+<g fill="#0b4935" stroke="#c7b98e" stroke-width="2">
+ <path d="M124 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M161 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M198 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M288 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M325 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M362 358v-22a13 13 0 0 1 26 0v22z"/>
+ <path d="M230 358v-34a26 26 0 0 1 52 0v34z"/>
+</g>
+<path d="M256 332a17 17 0 0 0-17 17v9h34v-9a17 17 0 0 0-17-17z" fill="#c69a3c" opacity=".8"/>
+<path d="M70 373h372" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+<path d="M112 389h288" stroke="#d8b45d" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+</svg>
